@@ -12,6 +12,18 @@
 
 字幕ファイル（WebVTT）　[日本語](https://hanageruge.com/karada-pose-jp/assets/karada-pose-jp.vtt)　·　[English](https://hanageruge.com/karada-pose-jp/assets/karada-pose-jp-en.vtt)
 
+## Karada Pose シリーズ
+
+Karada Poseの人体ポーズエンジンから、生き物の体を組み替えるツールと、日本のしぐさを集めた3D図鑑が生まれました。たとえば、城下町を舞台にしたゲームを作るなら、こんなふうに使えます。
+
+- [Karada Pose](https://hanageruge.com/works/karada-pose) で、橋を駆ける主人公の上体を前に傾け、地面を蹴った脚を後ろに伸ばす。
+- [Chimera Pose](https://hanageruge.com/works/chimera-pose) で、トリケラトプスに魚の尾をつなぎ、お堀から現れる敵を作る。
+- [Karada Pose JP](https://hanageruge.com/works/karada-pose-jp) で、侍が刀を抜く瞬間を観察。柄を引く右手と鞘を押さえる左手の動きから、和の雰囲気を描く。
+
+自分のゲームやアプリに取り入れるなら、[人体を動かす仕組み](https://hanageruge.com/works/karada-pose#integrate)と[生き物の部位を組み替える仕組み](https://hanageruge.com/works/chimera-pose#parts)も参考にしてください。
+
+ポーズを支える骨や筋肉は [JINTAI 3D](https://jintai3d.com/) で観察できます。作者のXは [@hanageruge](https://x.com/hanageruge) です。
+
 ## 開き方
 
 スマホやPCのブラウザで[3D図鑑を開く](https://hanageruge.github.io/karada-pose-jp/app/index.html)と、そのまま使えます。オフラインで使う場合は、[ZIP](https://github.com/hanageruge/karada-pose-jp/archive/refs/heads/main.zip) を展開し、`index.html` をブラウザで開きます。図鑑だけを使う場合は、`app/index.html` の1ファイルで動きます。3Dの表示と編集にはWebGLが必要です。
