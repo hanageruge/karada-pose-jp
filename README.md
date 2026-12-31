@@ -6,7 +6,7 @@
 
 日本のしぐさや文化を、615件のポーズから探る3D図鑑です。相撲や武士の構え、芝居の見得、学校で流行ったいたずらまで、気になる一瞬を好きな角度から眺められます。**図鑑の全機能を無料で使えます。** 画面と解説は日本語・英語に対応しています。
 
-[紹介ページ](https://hanageruge.com/works/karada-pose-jp)　·　[動画 横版 16:9](https://hanageruge.com/karada-pose-jp/assets/karada-pose-jp.mp4)　·　[動画 縦版 9:16](https://hanageruge.com/karada-pose-jp/assets/karada-pose-jp-portrait.mp4)　·　[3D図鑑](https://hanageruge.github.io/karada-pose-jp/app/index.html)
+[紹介ページ](https://hanageruge.com/works/karada-pose-jp)　·　[動画 横版 16:9](https://hanageruge.com/karada-pose-jp/assets/karada-pose-jp.mp4)　·　[動画 縦版 9:16](https://hanageruge.com/karada-pose-jp/assets/karada-pose-jp-portrait.mp4)　·　[3D図鑑](https://hanageruge.com/apps/karada-pose-jp/)
 
 和太鼓に合わせて、ルーレットからポーズの解説へ、さらに3Dから一枚の絵へ。[紹介ページの「動画を見る」](https://hanageruge.com/works/karada-pose-jp)で、画面の向きに合う36秒の動画を再生できます。日本語と英語を同時に表示し、音の説明が入った字幕も選べます。
 
@@ -26,7 +26,7 @@ Karada Poseの人体ポーズエンジンから、生き物の体を組み替え
 
 ## 開き方
 
-スマホやPCのブラウザで[3D図鑑を開く](https://hanageruge.github.io/karada-pose-jp/app/index.html)と、そのまま使えます。オフラインで使う場合は、[ZIP](https://github.com/hanageruge/karada-pose-jp/archive/refs/heads/main.zip) を展開し、`index.html` をブラウザで開きます。図鑑だけを使う場合は、`app/index.html` の1ファイルで動きます。3Dの表示と編集にはWebGLが必要です。
+スマホやPCのブラウザで[3D図鑑を開く](https://hanageruge.com/apps/karada-pose-jp/)と、そのまま使えます。[GitHub Pages版](https://hanageruge.github.io/karada-pose-jp/app/index.html)も利用できます。オフラインで使う場合は、[ZIP](https://github.com/hanageruge/karada-pose-jp/archive/refs/heads/main.zip) を展開し、`index.html` をブラウザで開きます。図鑑だけを使う場合は、`app/index.html` の1ファイルで動きます。3Dの表示と編集にはWebGLが必要です。
 
 | やりたいこと | 操作 |
 | --- | --- |
@@ -38,9 +38,12 @@ Karada Poseの人体ポーズエンジンから、生き物の体を組み替え
 
 ## 「へえ！」と思ったら、解説ごとシェア
 
-1. [四股の解説](https://hanageruge.github.io/karada-pose-jp/app/index.html#JP1270!ja!info)など、気になるポーズの「解説」か「保存」で「シェア」を押します。
+1. [四股の解説](https://hanageruge.com/apps/karada-pose-jp/#JP1270!ja!info)など、気になるポーズの「解説」か「保存」で「シェア」を押します。
 2. 「日本語」か「English」を選ぶと、図鑑の表示言語はそのままで、画像と投稿文の言語が切り替わります。
-3. 「画像をシェア」を押し、端末の共有画面で送り先を選びます。画像は端末内で作成し、図鑑から自動でアップロードすることはありません。
+3. 投稿文には `#KaradaPose` と `#KaradaPoseJP` が入ります。感想を書き足したり、タグを編集したりできます。
+4. 「画像をシェア」を押し、端末の共有画面で送り先を選びます。画像は端末内で作成し、図鑑から自動でアップロードすることはありません。
+
+「Xに投稿」では編集した文がXの投稿画面に入ります。画像も載せる場合は先にPNGを保存して、Xで添付してください。
 
 HTTPで開いたときなど「画像をシェア」が表示されない場合は、スマホで画像を長押しするか、「画像を保存」でPNGを保存して投稿に添えてください。画像しか届かないアプリでも、「投稿文をコピー」で解説を貼り付けられます。
 
@@ -50,9 +53,9 @@ HTTPで開いたときなど「画像をシェア」が表示されない場合�
 
 | 図鑑のポーズ | 3Dの参考画像 | AI生成例 |
 | --- | --- | --- |
-| [JP1270 四股](https://hanageruge.github.io/karada-pose-jp/app/index.html#JP1270!ja) | [<img src="./assets/JP1270.webp" alt="片脚を高く上げて上体を傾ける3Dモデル" width="136">](./assets/JP1270.webp) | [<img src="./assets/JP1270-ai.webp" alt="赤い日輪を背に四股を踏む浮世絵風の力士" width="240">](./assets/JP1270-ai.webp) |
-| [JP2021 深く踏み込む侍の抜刀](https://hanageruge.github.io/karada-pose-jp/app/index.html#JP2021!ja) | [<img src="./assets/JP2021.webp" alt="右膝を曲げて刀を抜く3Dモデル" width="136">](./assets/JP2021.webp) | [<img src="./assets/JP2021-ai.webp" alt="雨の竹林で刀を抜く侍" width="240">](./assets/JP2021-ai.webp) |
-| [JP001 カンチョー](https://hanageruge.github.io/karada-pose-jp/app/index.html#JP001!ja) | [<img src="./assets/JP001.webp" alt="腰を落として両手を組む3Dモデル" width="136">](./assets/JP001.webp) | [<img src="./assets/JP001-ai.webp" alt="ひょいとかわされて構えだけが残った小学生" width="240">](./assets/JP001-ai.webp) |
+| [JP1270 四股](https://hanageruge.com/apps/karada-pose-jp/#JP1270!ja) | [<img src="./assets/JP1270.webp" alt="片脚を高く上げて上体を傾ける3Dモデル" width="136">](./assets/JP1270.webp) | [<img src="./assets/JP1270-ai.webp" alt="赤い日輪を背に四股を踏む浮世絵風の力士" width="240">](./assets/JP1270-ai.webp) |
+| [JP2021 深く踏み込む侍の抜刀](https://hanageruge.com/apps/karada-pose-jp/#JP2021!ja) | [<img src="./assets/JP2021.webp" alt="右膝を曲げて刀を抜く3Dモデル" width="136">](./assets/JP2021.webp) | [<img src="./assets/JP2021-ai.webp" alt="雨の竹林で刀を抜く侍" width="240">](./assets/JP2021-ai.webp) |
+| [JP001 カンチョー](https://hanageruge.com/apps/karada-pose-jp/#JP001!ja) | [<img src="./assets/JP001.webp" alt="腰を落として両手を組む3Dモデル" width="136">](./assets/JP001.webp) | [<img src="./assets/JP001-ai.webp" alt="ひょいとかわされて構えだけが残った小学生" width="240">](./assets/JP001-ai.webp) |
 
 1. 図鑑の「ポーズ」で「JP2021」を検索し、刀を抜く右手と鞘を支える左手が見える角度まで回します。
 2. 「解説」の「画像生成AI用プロンプト」で「プロンプトをコピー」と「PNGを保存」を押します。全615件のプロンプトは、日本語と英語で切り替えられます。
