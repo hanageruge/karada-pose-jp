@@ -6,11 +6,11 @@
 
 日本のしぐさや文化を、615件のポーズから探る3D図鑑です。相撲や武士の構え、芝居の見得、学校で流行ったいたずらまで、気になる一瞬を好きな角度から眺められます。**図鑑の全機能を無料で使えます。** 画面と解説は日本語・英語に対応しています。
 
-[紹介ページ](https://hanageruge.github.io/karada-pose-jp/)　·　[動画 横版 16:9](https://hanageruge.github.io/karada-pose-jp/assets/karada-pose-jp.mp4)　·　[動画 縦版 9:16](https://hanageruge.github.io/karada-pose-jp/assets/karada-pose-jp-portrait.mp4)　·　[3D図鑑](https://hanageruge.github.io/karada-pose-jp/app/index.html)
+[紹介ページ](https://hanageruge.com/works/karada-pose-jp)　·　[動画 横版 16:9](https://hanageruge.com/karada-pose-jp/assets/karada-pose-jp.mp4)　·　[動画 縦版 9:16](https://hanageruge.com/karada-pose-jp/assets/karada-pose-jp-portrait.mp4)　·　[3D図鑑](https://hanageruge.github.io/karada-pose-jp/app/index.html)
 
-和太鼓に合わせて、ルーレットからポーズの解説へ、さらに3Dから一枚の絵へ。[紹介ページの「動画を見る」](https://hanageruge.github.io/karada-pose-jp/)で、画面の向きに合う36秒の動画を再生できます。日本語と英語を同時に表示し、音の説明が入った字幕も選べます。
+和太鼓に合わせて、ルーレットからポーズの解説へ、さらに3Dから一枚の絵へ。[紹介ページの「動画を見る」](https://hanageruge.com/works/karada-pose-jp)で、画面の向きに合う36秒の動画を再生できます。日本語と英語を同時に表示し、音の説明が入った字幕も選べます。
 
-字幕ファイル（WebVTT）　[日本語](https://hanageruge.github.io/karada-pose-jp/assets/karada-pose-jp.vtt)　·　[English](https://hanageruge.github.io/karada-pose-jp/assets/karada-pose-jp-en.vtt)
+字幕ファイル（WebVTT）　[日本語](https://hanageruge.com/karada-pose-jp/assets/karada-pose-jp.vtt)　·　[English](https://hanageruge.com/karada-pose-jp/assets/karada-pose-jp-en.vtt)
 
 ## 開き方
 
