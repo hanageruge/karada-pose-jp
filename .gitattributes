@@ -1,0 +1,2 @@
+# Generated offline bundle includes verbatim GLSL strings. Keep its bytes intact.
+app/index.html -text linguist-generated=true whitespace=-blank-at-eol
