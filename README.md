@@ -26,6 +26,10 @@ Karada Poseの人体ポーズエンジンから、生き物の体を組み替え
 
 ## 開き方
 
+[使い方を試す](https://hanageruge.com/apps/karada-pose-jp/?tutorial=1)　·　[English tutorial](https://hanageruge.com/apps/karada-pose-jp/?tutorial=1&lang=en)
+
+初めての方は、画面上の「使い方」を押してみてください。ポーズを選び、「おまかせ」で解説を開いたら、横から見たり、手首の白い点を動かしたりしてみましょう。最後に、好きな角度で画像を保存する方法と、解説付きでシェアする方法を紹介します。途中で案内を閉じても、動かしたポーズはそのままです。
+
 スマホやPCのブラウザで[3D図鑑を開く](https://hanageruge.com/apps/karada-pose-jp/)と、そのまま使えます。[GitHub Pages版](https://hanageruge.github.io/karada-pose-jp/app/index.html)も利用できます。オフラインで使う場合は、[ZIP](https://github.com/hanageruge/karada-pose-jp/archive/refs/heads/main.zip) を展開し、`index.html` をブラウザで開きます。図鑑だけを使う場合は、`app/index.html` の1ファイルで動きます。3Dの表示と編集にはWebGLが必要です。
 
 | やりたいこと | 操作 |
